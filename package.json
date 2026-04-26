@@ -1,0 +1,11 @@
+{
+  "name": "tp2-nodejs-docker",
+  "version": "1.0.0",
+  "description": "Application Node.js dockerisée – TP2 Collège de Maisonneuve",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Sonia Mhimdi",
+  "license": "MIT"
+}
